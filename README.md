@@ -1,30 +1,19 @@
-# Audiophile – WordPress Website
+# Audiophile — Figma to WordPress Project
 
-Audiophile is a WordPress website developed as part of my professional training in WordPress and web development.
+Visual implementation of a website based on a Figma design.
+This project focuses on layout accuracy, responsive behavior, and UI structure using WordPress and Elementor.
 
-The project was built by replicating a Figma design and focuses on layout precision, UI consistency, and responsive behavior using Elementor.
+## What was done
+- Figma to Web layout implementation
+- Responsive design for mobile, tablet and desktop
+- Custom styling with Elementor and CSS
+- UI structure and visual consistency
 
-## Project Overview
-- Custom WordPress site
-- Visual implementation based on a Figma design
-- Built locally and later migrated to hosting
-- Focus on frontend structure and user experience
-
-## Technologies & Tools
+## Tech stack
 - WordPress
-- Elementor / Elementor Pro
-- WooCommerce (structure and product layout)
-- Figma (design reference)
-- Responsive design principles
+- Elementor
+- Custom CSS
+- Responsive design
 
-## Live Site
-https://maroon-hippopotamus-508403.hostingersite.com
-
-## Repository Notes
-This repository does not include the full WordPress installation.
-
-The main purpose of this project is to showcase:
-- Layout building with Elementor
-- Design-to-code translation from Figma
-- WordPress configuration and site setup
-
+## Live site
+https://audiophile.uno
